@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tool-schema-json-minifier"
+version = "0.1.0"
+description = "Compresses verbose JSON Schema tool definitions via description pruning and $defs deduplication while preserving all validation constraints"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+tool-schema-json-minifier = "tool_schema_json_minifier.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["tool_schema_json_minifier*"]
